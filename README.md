@@ -1,6 +1,11 @@
-# Wed-test
-Static one-page wedding website (location, schedule, forms, countdown).
+# Jeri & Diego — boda
 
-- Edit placeholders in `index.html` (names, venue, schedule, form links). The countdown target is the `data-date` attribute of `#countdown`.
-- Publish: repo Settings > Pages > deploy from branch `main`, folder `/ (root)`.
-- Custom domain: add it in Pages settings (creates a `CNAME` file) and configure DNS.
+Static, client-side-only wedding website for GitHub Pages. Guest-facing content
+is written in Spanish and the current page covers the weekend of 4–6 June 2027
+in Belmonte.
+
+- Main content lives in `index.html`; code identifiers remain in English.
+- The countdown target is the `data-date` attribute of `#countdown`.
+- Publish from repository Settings > Pages, branch `main`, folder `/ (root)`.
+- Add a `CNAME` file only after a custom domain has been selected and approved,
+  then configure the corresponding DNS records.
