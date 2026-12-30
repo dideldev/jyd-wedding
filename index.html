@@ -17,22 +17,24 @@
     <h1>Jeri <span>&amp;</span> Diego</h1>
     <p class="hero__date">Belmonte · 4—6 de junio de 2027</p>
     <p class="hero__intro">Nos casamos y nos encantaría compartir estos días contigo.</p>
-    <a class="button button--light" href="#rsvp">Cuéntanos si vienes <span aria-hidden="true">↘</span></a>
+    <a class="button button--light" href="#confirmacion">Cuéntanos si vienes <span aria-hidden="true">↘</span></a>
     <div class="countdown-wrap">
       <p class="countdown-label">Falta para celebrar juntos</p>
-      <div id="countdown" class="countdown" data-date="2027-06-05T17:00:00+02:00" aria-live="polite">
+      <div id="countdown" class="countdown" data-date="2027-06-05T17:00:00+02:00" data-end-date="2027-06-06T15:00:00+02:00" aria-live="polite">
         <div><span id="days">--</span><small>días</small></div>
         <div><span id="hours">--</span><small>horas</small></div>
         <div><span id="minutes">--</span><small>minutos</small></div>
         <div><span id="seconds">--</span><small>segundos</small></div>
       </div>
+      <p id="countdown-message" class="countdown-message" aria-live="polite"></p>
     </div>
   </header>
 
   <nav class="site-nav" aria-label="Navegación principal">
-    <a href="#weekend">El fin de semana</a>
-    <a href="#accommodation">Dónde dormir</a>
-    <a href="#rsvp">Confirma</a>
+    <a href="#fin-de-semana">El fin de semana</a>
+    <a href="#alojamiento">Dónde dormir</a>
+    <a href="#que-hacer">Qué hacer</a>
+    <a href="#confirmacion">Confirma</a>
   </nav>
 
   <main id="content">
@@ -43,10 +45,10 @@
       <a class="text-link" href="https://maps.app.goo.gl/CL5bj48jfHdLh5F18" target="_blank" rel="noopener">Conoce el Palacete de Belmonte <span aria-hidden="true">↗</span></a>
     </section>
 
-    <section id="weekend" class="section" aria-labelledby="weekend-title">
+    <section id="fin-de-semana" class="section" aria-labelledby="titulo-fin-de-semana">
       <div class="section-heading">
         <p class="eyebrow">El plan</p>
-        <h2 id="weekend-title">El fin de semana</h2>
+        <h2 id="titulo-fin-de-semana">El fin de semana</h2>
       </div>
       <div class="events">
         <article class="event-card">
@@ -73,11 +75,11 @@
       </div>
     </section>
 
-    <section id="accommodation" class="section section--accommodation" aria-labelledby="stay-title">
+    <section id="alojamiento" class="section section--accommodation" aria-labelledby="titulo-alojamiento">
       <div class="section-heading section-heading--split">
         <div>
           <p class="eyebrow">Para quedarse</p>
-          <h2 id="stay-title">Duerme en Belmonte</h2>
+          <h2 id="titulo-alojamiento">Duerme en Belmonte</h2>
         </div>
         <p class="section-heading__note">El Palacete está reservado para la celebración y algunas personas de la familia. Para el resto, aquí tienes opciones cercanas.</p>
       </div>
@@ -86,57 +88,104 @@
           <p class="stay-card__type">Hoteles y hospederías</p>
           <h3>Para descansar con todas las comodidades</h3>
           <ul>
-            <li>Palacio del Infante Don Juan Manuel Hotel-Spa</li>
-            <li>Hospedería Palacio Buenavista</li>
-            <li>Hospedería Real Casona La Beltraneja</li>
-            <li>Hotel Rural El Bálsamo</li>
+            <li><a href="https://www.hotelspainfantedonjuanmanuel.es/" target="_blank" rel="noopener">Palacio del Infante Don Juan Manuel Hotel-Spa <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.palaciobuenavista.es/" target="_blank" rel="noopener">Hospedería Palacio Buenavista <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.booking.com/hotel/es/hospederia-real-casona-la-beltraneja.es.html" target="_blank" rel="noopener">Hospedería Real Casona La Beltraneja <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.elbalsamo.com/" target="_blank" rel="noopener">Hotel Rural El Bálsamo <span aria-hidden="true">↗</span></a></li>
           </ul>
         </article>
         <article class="stay-card">
           <p class="stay-card__type">Apartamentos rurales</p>
           <h3>Para compartir y estar como en casa</h3>
           <ul>
-            <li>Complejo La Serrería</li>
-            <li>Apartamentos Casa de la Vieja</li>
-            <li>Apartamentos El Búho</li>
-            <li>El Paseo · Alojamientos Rurales</li>
-            <li>VUT Ínsula Barataria</li>
+            <li><a href="https://complejolaserreria.com/" target="_blank" rel="noopener">Complejo La Serrería <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.lacasadelavieja.com/" target="_blank" rel="noopener">Apartamentos Casa de la Vieja <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://apartamentoselbuho.com/" target="_blank" rel="noopener">Apartamentos El Búho <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.booking.com/hotel/es/el-paseo-belmonte.es.html" target="_blank" rel="noopener">El Paseo · Alojamientos Rurales <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.casainsulabarataria.com/" target="_blank" rel="noopener">VUT Ínsula Barataria <span aria-hidden="true">↗</span></a></li>
           </ul>
         </article>
         <article class="stay-card">
           <p class="stay-card__type">Casas rurales</p>
           <h3>Para grupos y fines de semana largos</h3>
           <ul>
-            <li>La Casa de la Vieja · La Yaya</li>
-            <li>Casa Rural La Casa de Gonzala</li>
-            <li>Casa Rural El Infante</li>
-            <li>El Retiro del Pilar</li>
-            <li>Casa Rural Casablanca</li>
-            <li>Casa Rural Descanso del Quijote</li>
-            <li>Casa de la Abuela</li>
-            <li>Casa Rural La Isabelica</li>
-            <li>Casa Pedro Páez</li>
-            <li>Casa Rural Bellamonte</li>
-            <li>Casa Rural Conde Lucanor</li>
-            <li>Casa Rural La Simona</li>
+            <li><a href="https://www.lacasadelavieja.com/casa-la-yaya.html" target="_blank" rel="noopener">La Casa de la Vieja · La Yaya <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://lacasadegonzala.com/" target="_blank" rel="noopener">Casa Rural La Casa de Gonzala <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.tripadvisor.es/Hotel_Review-g1072384-d1456648-Reviews-Casa_Rural_El_Infante-Belmonte_Province_of_Cuenca_Castile_La_Mancha.html" target="_blank" rel="noopener">Casa Rural El Infante <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.elretirodelpilar.com/" target="_blank" rel="noopener">El Retiro del Pilar <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.casaruralcasablanca.com/" target="_blank" rel="noopener">Casa Rural Casablanca <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.descansodelquijote.com/" target="_blank" rel="noopener">Casa Rural Descanso del Quijote <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://casa-rural-casa-la-abuela.hotelcastillalamancha.com/es/" target="_blank" rel="noopener">Casa de la Abuela <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.casaruralbelmonte.es/nuestras-casas/casa-rural-la-isabelica.html" target="_blank" rel="noopener">Casa Rural La Isabelica <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.casaruralbelmonte.es/nuestras-casas/casa-rural-pedro-paez.html" target="_blank" rel="noopener">Casa Pedro Páez <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.casaruralbellamonte.com/" target="_blank" rel="noopener">Casa Rural Bellamonte <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.booking.com/hotel/es/conde-lucanor.es.html" target="_blank" rel="noopener">Casa Rural Conde Lucanor <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.casalasimona.com/" target="_blank" rel="noopener">Casa Rural La Simona <span aria-hidden="true">↗</span></a></li>
           </ul>
         </article>
       </div>
       <p class="section__footer"><a class="text-link" href="https://belmonteturismo.es/alojamiento-en-belmonte-hoteles-y-apartamentos" target="_blank" rel="noopener">Ver alojamientos, contactos y enlaces <span aria-hidden="true">↗</span></a></p>
     </section>
 
-    <section class="section section--transport" aria-labelledby="transport-title">
+    <section id="como-llegar" class="section section--transport" aria-labelledby="titulo-como-llegar">
       <div class="transport-panel">
         <p class="eyebrow">Cómo llegar</p>
-        <h2 id="transport-title">Nos vemos en Belmonte</h2>
+        <h2 id="titulo-como-llegar">Nos vemos en Belmonte</h2>
         <p>En esta ocasión no habrá minibús: cada persona llegará en su propio coche. Si puedes compartir viaje, será una buena forma de empezar la celebración.</p>
+        <div class="map-embed">
+          <iframe title="Mapa del Palacete de Belmonte" src="https://www.google.com/maps?q=Palacete+de+Belmonte,+Calle+Eugenia+de+Montijo,+12,+Belmonte&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
         <a class="button" href="https://maps.app.goo.gl/CL5bj48jfHdLh5F18" target="_blank" rel="noopener">Abrir ubicación <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
-    <section id="rsvp" class="section section--rsvp" aria-labelledby="rsvp-title">
+    <section id="que-hacer" class="section section--things-to-do" aria-labelledby="titulo-que-hacer">
+      <div class="section-heading">
+        <p class="eyebrow">Cuando no estemos de celebración (Sábado antes de la boda y Domingo)</p>
+        <h2 id="titulo-que-hacer">Un paseo por Belmonte</h2>
+        <p class="lead">El pueblo tiene mucho que ofrecer entre brindis. Aquí van algunas ideas para disfrutarlo a vuestro ritmo.</p>
+      </div>
+      <div class="local-grid">
+        <article class="stay-card">
+          <p class="stay-card__type">Para comer y tomar algo</p>
+          <h3>Restaurantes y cafeterías</h3>
+          <ul>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Restaurante+El+Convento+Belmonte+Cuenca" target="_blank" rel="noopener">Restaurante El Convento <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Restaurante+La+Ventica+Belmonte+Cuenca" target="_blank" rel="noopener">Restaurante La Ventica <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Restaurante+La+Muralla+Belmonte+Cuenca" target="_blank" rel="noopener">Restaurante La Muralla <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=El+Bodegon+de+Buenavista+Belmonte+Cuenca" target="_blank" rel="noopener">El Bodegón de Buenavista <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Jicara+Taberna+de+Belmonte+Cuenca" target="_blank" rel="noopener">Jícara · Taberna de Belmonte <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Bar+Pizzeria+El+Arco+Belmonte+Cuenca" target="_blank" rel="noopener">Bar Pizzería El Arco <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Bar+Entretapas+Belmonte+Cuenca" target="_blank" rel="noopener">Bar Entretapas <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Ascape+Bar+Belmonte+Cuenca" target="_blank" rel="noopener">Ascape Bar <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Cafeteria+La+Gata+Negra+Belmonte+Cuenca" target="_blank" rel="noopener">Cafetería La Gata Negra <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Bar+La+Parada+Belmonte+Cuenca" target="_blank" rel="noopener">Bar La Parada <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Bar+de+la+Piscina+Belmonte+Cuenca" target="_blank" rel="noopener">Bar de la Piscina <small>(solo en verano)</small> <span aria-hidden="true">↗</span></a></li>
+          </ul>
+          <a class="text-link" href="https://belmonteturismo.es/gastronomia-de-belmonte-cocina-manchega" target="_blank" rel="noopener">Ver la lista completa <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="stay-card">
+          <p class="stay-card__type">Sábado por la mañana</p>
+          <h3>Historia, paisaje y molinos</h3>
+          <ul>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Castillo+de+Belmonte+Cuenca" target="_blank" rel="noopener">Visitar el Castillo de Belmonte <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Colegiata+de+San+Bartolome+Belmonte+Cuenca" target="_blank" rel="noopener">Descubrir la Colegiata de San Bartolomé <span aria-hidden="true">↗</span></a></li>
+            <li>Recorrer las murallas y sus puertas</li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Molinos+de+viento+de+Belmonte+Cuenca" target="_blank" rel="noopener">Dar un paseo hasta los molinos de viento <span aria-hidden="true">↗</span></a></li>
+          </ul>
+          <p class="stay-card__note">También hay visitas guiadas. Si somos suficientes personas interesadas, organizaremos un grupo.</p>
+          <a class="text-link" href="https://belmonteturismo.es/monumentos-y-rincones-de-belmonte" target="_blank" rel="noopener">Ver monumentos y rincones <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <div class="things-to-do__footer">
+        <p>Si tenéis dudas, queréis que os ayudemos a reservar un restaurante o necesitáis alguna sugerencia, escribidnos y estaremos encantados de ayudar.</p>
+        <a class="text-link" href="https://belmonteturismo.es/" target="_blank" rel="noopener">Visitar la web de Turismo de Belmonte <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section id="confirmacion" class="section section--rsvp" aria-labelledby="titulo-confirmacion">
       <p class="eyebrow">Tu turno</p>
-      <h2 id="rsvp-title">¿A qué te apuntas?</h2>
+      <h2 id="titulo-confirmacion">¿A qué te apuntas?</h2>
       <p class="lead">Cuéntanos qué días te gustaría acompañarnos, si dormirás en Belmonte y cualquier otra cosa que debamos saber.</p>
       <a class="button button--dark" href="https://docs.google.com/forms/d/e/1FAIpQLSdEZ9q0l66ptGt1wvhtsBsu-SA_VUbxu0ahuX-_mlpJ-lg44w/viewform?usp=header" target="_blank" rel="noopener">Rellenar el formulario <span aria-hidden="true">↗</span></a>
       <p class="fine-print">Este es un formulario inicial. Más adelante compartiremos uno actualizado con todos los detalles.</p>
